@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chandra Shekhar | Portfolio</title>
+    <link rel="stylesheet" href="ports.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">CShekhar<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content reveal">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm <span>Chandra Shekhar</span></h1>
+
+            <h2>I'm a <span id="typing"></span></h2>
+
+            <p class="description">
+                I am a BCA pursuing student passionate about web
+                development, programming and creative technology.
+                I love learning new skills and building amazing projects.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="hero-image reveal">
+            <div class="profile-circle">
+                <div class="profile-text">CS</div>
+            </div>
+            <div class="floating-card">💻 Web Developer</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <h2 class="section-title reveal">About <span>Me</span></h2>
+
+        <div class="about-box reveal">
+            <h3>Who Am I?</h3>
+            <p>
+                My name is Chandra Shekhar. I am pursuing BCA at
+                Om Kothari Institute College. I am interested in
+                computer technology, web designing and programming.
+                I am currently learning HTML, CSS, JavaScript and C.
+                My goal is to become a skilled IT professional.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+        <h2 class="section-title reveal">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+            <div class="skill-card reveal">
+                <div class="skill-icon">🌐</div>
+                <h3>HTML</h3>
+                <div class="progress"><span style="--level:90%"></span></div>
+                <p>90%</p>
+            </div>
+
+            <div class="skill-card reveal">
+                <div class="skill-icon">🎨</div>
+                <h3>CSS</h3>
+                <div class="progress"><span style="--level:80%"></span></div>
+                <p>80%</p>
+            </div>
+
+            <div class="skill-card reveal">
+                <div class="skill-icon">⚡</div>
+                <h3>JavaScript</h3>
+                <div class="progress"><span style="--level:65%"></span></div>
+                <p>65%</p>
+            </div>
+
+            <div class="skill-card reveal">
+                <div class="skill-icon">💻</div>
+                <h3>C Programming</h3>
+                <div class="progress"><span style="--level:70%"></span></div>
+                <p>70%</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <h2 class="section-title reveal">My <span>Projects</span></h2>
+
+        <div class="projects-container">
+
+            <div class="project-card reveal">
+                <div class="project-icon">📝</div>
+                <h3>Student Registration Form</h3>
+                <p>A responsive student registration form using HTML and CSS.</p>
+                <a href="http://127.0.0.1:5500/registrform.html">Learn More →</a>
+            </div>
+
+            <div class="project-card reveal">
+                <div class="project-icon">🧠</div>
+                <h3>Online Quiz Application</h3>
+                <p>An interactive quiz application developed using JavaScript.</p>
+                <a href="http://127.0.0.1:5500/quiz.html">Learn More →</a>
+            </div>
+
+            <div class="project-card reveal">
+                <div class="project-icon">📊</div>
+                <h3>Student Dashboard</h3>
+                <p>A modern dashboard displaying student information and activities.</p>
+                <a href="http://127.0.0.1:5500/dashboard.html">Learn More →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+        <h2 class="section-title reveal">Contact <span>Me</span></h2>
+
+        <form class="contact-form reveal" id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+            <p id="formMessage"></p>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>Chandra Shekhar<span>.</span></h3>
+        <p>Designed with ❤️ using HTML, CSS & JavaScript</p>
+        <p>© 2026 All Rights Reserved.</p>
+    </footer>
+
+    <script src="folio.js"></script>
+</body>
+</html>
